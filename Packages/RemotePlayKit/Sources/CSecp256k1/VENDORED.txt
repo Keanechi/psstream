@@ -1,0 +1,4 @@
+bitcoin-core/secp256k1 v0.8.0 (commit 6e2c8bc4ecdc6e71dbe7a368f360d8d453ce435d), MIT (COPYING).
+Vendored files only: include/secp256k1.h, include/secp256k1_ecdh.h, include/secp256k1_preallocated.h, src/*.h, src/secp256k1.c,
+src/precomputed_ecmult.c, src/precomputed_ecmult_gen.c, src/modules/ecdh/main_impl.h. Unmodified.
+Built with ENABLE_MODULE_ECDH. See docs/decisions/0004-libsecp256k1.md.
